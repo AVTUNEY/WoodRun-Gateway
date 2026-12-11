@@ -1,5 +1,7 @@
 # azure-functions
 
+<img src="../../assets/plugin-icons/azure-functions.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Serverless](README.md#serverless)
+
 Forward requests to an HTTP-triggered Azure Function.
 
 ## Example

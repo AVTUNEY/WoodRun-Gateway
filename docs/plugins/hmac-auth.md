@@ -1,5 +1,7 @@
 # hmac-auth
 
+<img src="../../assets/plugin-icons/hmac-auth.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Verify requests signed with a consumer’s HMAC credential.
 
 ## Example

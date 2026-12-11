@@ -1,5 +1,7 @@
 # ai-proxy
 
+<img src="../../assets/plugin-icons/ai-proxy.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [AI gateway](README.md#ai-gateway)
+
 Forward model requests to a configured provider.
 
 ## Example

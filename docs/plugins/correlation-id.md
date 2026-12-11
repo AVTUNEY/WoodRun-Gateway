@@ -1,5 +1,7 @@
 # correlation-id
 
+<img src="../../assets/plugin-icons/correlation-id.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Transformations](README.md#transformations)
+
 Forward a request identifier so the client and upstream can correlate their logs.
 
 ## Example

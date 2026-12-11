@@ -1,5 +1,7 @@
 # basic-auth
 
+<img src="../../assets/plugin-icons/basic-auth.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Authenticate a consumer with an HTTP Basic username and password.
 
 ## Example

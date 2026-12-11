@@ -1,5 +1,7 @@
 # ai-prompt-guard
 
+<img src="../../assets/plugin-icons/ai-prompt-guard.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [AI gateway](README.md#ai-gateway)
+
 Filter chat prompts before they reach the model.
 
 ## Example

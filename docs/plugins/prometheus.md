@@ -1,5 +1,7 @@
 # prometheus
 
+<img src="../../assets/plugin-icons/prometheus.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Observability](README.md#observability)
+
 Expose gateway counters and histograms in Prometheus text format.
 
 ## Example

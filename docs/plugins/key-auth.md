@@ -1,5 +1,7 @@
 # key-auth
 
+<img src="../../assets/plugin-icons/key-auth.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 key-auth identifies the consumer from an API key. Requests without a valid key are rejected with `401`, unless an
 anonymous consumer is configured. Priority 1250, protocols `http`, `https`, `grpc`, `grpcs`.
 

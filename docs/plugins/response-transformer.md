@@ -1,5 +1,7 @@
 # response-transformer
 
+<img src="../../assets/plugin-icons/response-transformer.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Transformations](README.md#transformations)
+
 Change response headers or JSON fields before sending the response to the client.
 
 ## Example

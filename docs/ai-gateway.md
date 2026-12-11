@@ -2,6 +2,24 @@
 
 The [ai-proxy](plugins/ai-proxy.md) plugin connects a route to a model provider. You can exercise the client request, gateway routing and response format locally before choosing a provider or supplying credentials.
 
+## Connect a provider
+
+Set `config.model.provider` on the [AI Proxy plugin](plugins/ai-proxy.md). Use `model.name` for the upstream model and `auth` for its credentials. Choose the driver that matches your deployment.
+
+| Provider | Driver ID | Connection settings |
+|---|---|---|
+| <a name="provider-openai"></a><img src="../assets/provider-icons/openai.webp" width="28" height="28" alt=""> **OpenAI** | `openai` | Set the model ID in `model.name` and send a bearer key with `auth.header_name` and `auth.header_value`. |
+| <a name="provider-azure"></a><img src="../assets/provider-icons/azure.webp" width="28" height="28" alt=""> **Azure OpenAI** | `azure` | Set `azure_instance`, `azure_deployment_id`, and `azure_api_version` under `model.options`. Use an API key or Azure managed identity. |
+| <a name="provider-anthropic"></a><img src="../assets/provider-icons/anthropic.webp" width="28" height="28" alt=""> **Anthropic** | `anthropic` | Set the model ID, send the key in `x-api-key`, and choose the API version with `model.options.anthropic_version`. |
+| <a name="provider-cohere"></a><img src="../assets/provider-icons/cohere.webp" width="28" height="28" alt=""> **Cohere** | `cohere` | Set `model.name` to the Cohere model ID and pass the bearer key in the `Authorization` header. |
+| <a name="provider-mistral"></a><img src="../assets/provider-icons/mistral.webp" width="28" height="28" alt=""> **Mistral** | `mistral` | Set `model.options.upstream_url` to your model endpoint and `mistral_format` to `openai` or `ollama`. |
+| <a name="provider-llama2"></a><img src="../assets/provider-icons/meta.webp" width="28" height="28" alt=""> **Llama 2** | `llama2` | Set `model.options.upstream_url` to your model server and select `raw`, `openai`, or `ollama` with `llama2_format`. |
+| <a name="provider-huggingface"></a><img src="../assets/provider-icons/huggingface.webp" width="28" height="28" alt=""> **Hugging Face** | `huggingface` | Set the model ID or override the base endpoint with `model.options.upstream_url`. Set cache and model-loading preferences under `model.options.huggingface`. |
+| <a name="provider-gemini"></a><img src="../assets/provider-icons/gemini.webp" width="28" height="28" alt=""> **Google Gemini** | `gemini` | Use an API key, or configure a service account and the Vertex project and location under `model.options.gemini`. |
+| <a name="provider-bedrock"></a><img src="../assets/provider-icons/bedrock.webp" width="28" height="28" alt=""> **Amazon Bedrock** | `bedrock` | Set the model ID, select the region with `model.options.bedrock.aws_region` or `AWS_REGION`, and configure AWS credentials for request signing. |
+
+Check the [configuration reference](plugins/ai-proxy.md#configuration) for field names and defaults. The available operations depend on the driver. When moving from the fixture below to a provider, remove the fixture URL or replace it with your deployment endpoint.
+
 ## Try a chat request locally
 
 From the WoodRun repository root, publish the included echo server and start it from the directory containing the recorded provider responses. Leave it running.
@@ -52,22 +70,6 @@ curl -N http://127.0.0.1:8000/chat \
 ```
 
 The response contains server-sent events with incremental content followed by `data: [DONE]`.
-
-## Connect a provider
-
-Replace the fixture model and key with values for your deployment. Remove the local `upstream_url` override for drivers that construct their own provider URL, or set it to your actual model endpoint. Set `route_type` to match the operation. The plugin schema lists chat, completions and preserve modes. Support for a given operation depends on the driver.
-
-| Driver | Configuration to check |
-|---|---|
-| `openai`, `cohere` | Provider model ID and authorization header. |
-| `anthropic` | Model ID, API key header and `model.options.anthropic_version`. |
-| `azure` | Azure instance, deployment ID, API version, and API key or managed identity. |
-| `mistral`, `llama2` | Model endpoint and the matching `mistral_format` or `llama2_format` for your model server. |
-| `huggingface` | Model ID, endpoint and Hugging Face generation options. |
-| `gemini` | API key, or the project, location and service account for Vertex. |
-| `bedrock` | AWS region, model ID and credentials used to sign the request. |
-
-See the [provider fields](plugins/ai-proxy.md#configuration) for the exact configuration names.
 
 ## Shape prompts and application responses
 

@@ -1,5 +1,7 @@
 # aws-lambda
 
+<img src="../../assets/plugin-icons/aws-lambda.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Serverless](README.md#serverless)
+
 Invoke an AWS Lambda function when a request matches the route.
 
 ## Example

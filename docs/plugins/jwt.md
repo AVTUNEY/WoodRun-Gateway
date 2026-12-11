@@ -1,5 +1,7 @@
 # jwt
 
+<img src="../../assets/plugin-icons/jwt.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Verify signed JSON Web Tokens using credentials attached to consumers.
 
 ## Example

@@ -2,6 +2,26 @@
 
 WoodRun is a self-hosted API gateway for .NET 10. Put it in front of your services to route HTTP, gRPC, TCP, TLS, and UDP traffic. Configure authentication, rate limits, request transformations, logs, metrics, and traces with plugins. It runs from a declarative configuration file or PostgreSQL.
 
+[Quickstart](#send-your-first-request) · [Plugin catalog](docs/plugins/README.md) · [AI provider setup](docs/ai-gateway.md#connect-a-provider) · [Downloads](https://github.com/AVTUNEY/WoodRun-Gateway/releases)
+
+## Plugins and integrations
+
+All 43 plugins ship with the gateway. Pick one to open its configuration guide.
+
+| Category | Plugins |
+|---|---|
+| [<img src="assets/plugin-icons/key-auth.png" width="28" height="28" alt=""> **Authentication**](docs/plugins/README.md#authentication) | [ACL](docs/plugins/acl.md) · [Basic Auth](docs/plugins/basic-auth.md) · [HMAC Auth](docs/plugins/hmac-auth.md) · [JWT](docs/plugins/jwt.md) · [Key Auth](docs/plugins/key-auth.md) · [LDAP Auth](docs/plugins/ldap-auth.md) · [OAuth 2.0](docs/plugins/oauth2.md) · [Session](docs/plugins/session.md) |
+| [<img src="assets/plugin-icons/rate-limiting.png" width="28" height="28" alt=""> **Traffic control**](docs/plugins/README.md#traffic-control) | [ACME](docs/plugins/acme.md) · [Bot Detection](docs/plugins/bot-detection.md) · [CORS](docs/plugins/cors.md) · [IP Restriction](docs/plugins/ip-restriction.md) · [Proxy Cache](docs/plugins/proxy-cache.md) · [Rate Limiting](docs/plugins/rate-limiting.md) · [Redirect](docs/plugins/redirect.md) · [Request Size Limiting](docs/plugins/request-size-limiting.md) · [Request Termination](docs/plugins/request-termination.md) · [Response Rate Limiting](docs/plugins/response-ratelimiting.md) |
+| [<img src="assets/plugin-icons/grpc-gateway.png" width="28" height="28" alt=""> **Transformations**](docs/plugins/README.md#transformations) | [Correlation ID](docs/plugins/correlation-id.md) · [gRPC Gateway](docs/plugins/grpc-gateway.md) · [gRPC-Web](docs/plugins/grpc-web.md) · [Request Transformer](docs/plugins/request-transformer.md) · [Response Transformer](docs/plugins/response-transformer.md) · [Standard Webhooks](docs/plugins/standard-webhooks.md) |
+| [<img src="assets/plugin-icons/aws-lambda.png" width="28" height="28" alt=""> **Serverless**](docs/plugins/README.md#serverless) | [AWS Lambda](docs/plugins/aws-lambda.md) · [Azure Functions](docs/plugins/azure-functions.md) |
+| [<img src="assets/plugin-icons/opentelemetry.png" width="28" height="28" alt=""> **Observability**](docs/plugins/README.md#observability) | [Datadog](docs/plugins/datadog.md) · [OpenTelemetry](docs/plugins/opentelemetry.md) · [Prometheus](docs/plugins/prometheus.md) · [StatsD](docs/plugins/statsd.md) · [Zipkin](docs/plugins/zipkin.md) |
+| [<img src="assets/plugin-icons/http-log.png" width="28" height="28" alt=""> **Logging**](docs/plugins/README.md#logging) | [File Log](docs/plugins/file-log.md) · [HTTP Log](docs/plugins/http-log.md) · [Loggly](docs/plugins/loggly.md) · [Syslog](docs/plugins/syslog.md) · [TCP Log](docs/plugins/tcp-log.md) · [UDP Log](docs/plugins/udp-log.md) |
+| [<img src="assets/plugin-icons/ai-proxy.png" width="28" height="28" alt=""> **AI gateway**](docs/plugins/README.md#ai-gateway) | [AI Prompt Decorator](docs/plugins/ai-prompt-decorator.md) · [AI Prompt Guard](docs/plugins/ai-prompt-guard.md) · [AI Prompt Template](docs/plugins/ai-prompt-template.md) · [AI Proxy](docs/plugins/ai-proxy.md) · [AI Request Transformer](docs/plugins/ai-request-transformer.md) · [AI Response Transformer](docs/plugins/ai-response-transformer.md) |
+
+**AI model providers**
+
+[<img src="assets/provider-icons/openai.webp" width="22" height="22" alt=""> OpenAI](docs/ai-gateway.md#provider-openai) · [<img src="assets/provider-icons/azure.webp" width="22" height="22" alt=""> Azure OpenAI](docs/ai-gateway.md#provider-azure) · [<img src="assets/provider-icons/anthropic.webp" width="22" height="22" alt=""> Anthropic](docs/ai-gateway.md#provider-anthropic) · [<img src="assets/provider-icons/cohere.webp" width="22" height="22" alt=""> Cohere](docs/ai-gateway.md#provider-cohere) · [<img src="assets/provider-icons/mistral.webp" width="22" height="22" alt=""> Mistral](docs/ai-gateway.md#provider-mistral) · [<img src="assets/provider-icons/meta.webp" width="22" height="22" alt=""> Llama 2](docs/ai-gateway.md#provider-llama2) · [<img src="assets/provider-icons/huggingface.webp" width="22" height="22" alt=""> Hugging Face](docs/ai-gateway.md#provider-huggingface) · [<img src="assets/provider-icons/gemini.webp" width="22" height="22" alt=""> Google Gemini](docs/ai-gateway.md#provider-gemini) · [<img src="assets/provider-icons/bedrock.webp" width="22" height="22" alt=""> Amazon Bedrock](docs/ai-gateway.md#provider-bedrock)
+
 ## Send your first request
 
 Use a terminal with the .NET 10 SDK, curl, and Git on macOS or Linux. The example runs entirely on loopback. The sample ASP.NET Core app serves `/hello.txt` on port 18081 and WoodRun accepts traffic on port 18080.

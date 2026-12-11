@@ -1,5 +1,7 @@
 # oauth2
 
+<img src="../../assets/plugin-icons/oauth2.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Issue OAuth 2.0 tokens and authenticate bearer requests.
 
 ## Example

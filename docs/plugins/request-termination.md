@@ -1,5 +1,7 @@
 # request-termination
 
+<img src="../../assets/plugin-icons/request-termination.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Answer a matched request directly from the gateway.
 
 ## Example

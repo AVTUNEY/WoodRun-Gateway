@@ -1,5 +1,7 @@
 # response-ratelimiting
 
+<img src="../../assets/plugin-icons/response-ratelimiting.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Meter usage reported by an upstream response header.
 
 ## Example

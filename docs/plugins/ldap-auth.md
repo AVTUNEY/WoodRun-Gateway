@@ -1,5 +1,7 @@
 # ldap-auth
 
+<img src="../../assets/plugin-icons/ldap-auth.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Verify client credentials by binding to an LDAP directory.
 
 ## Example

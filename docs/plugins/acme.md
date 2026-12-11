@@ -1,5 +1,7 @@
 # acme
 
+<img src="../../assets/plugin-icons/acme.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Obtain and renew TLS certificates using the ACME HTTP-01 challenge.
 
 ## Example

@@ -1,5 +1,7 @@
 # request-size-limiting
 
+<img src="../../assets/plugin-icons/request-size-limiting.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Reject request bodies over a configured size.
 
 ## Example

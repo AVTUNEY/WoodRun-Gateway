@@ -1,5 +1,7 @@
 # request-transformer
 
+<img src="../../assets/plugin-icons/request-transformer.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Transformations](README.md#transformations)
+
 Change the request that WoodRun forwards to an upstream service.
 
 ## Example

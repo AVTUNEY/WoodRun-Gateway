@@ -1,5 +1,7 @@
 # grpc-web
 
+<img src="../../assets/plugin-icons/grpc-web.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Transformations](README.md#transformations)
+
 Translate browser gRPC-Web calls for a gRPC upstream.
 
 ## Example

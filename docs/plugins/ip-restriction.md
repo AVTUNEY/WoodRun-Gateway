@@ -1,5 +1,7 @@
 # ip-restriction
 
+<img src="../../assets/plugin-icons/ip-restriction.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Allow or deny client IP addresses and CIDR ranges.
 
 ## Example

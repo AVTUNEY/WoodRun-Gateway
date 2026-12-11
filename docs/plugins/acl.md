@@ -1,5 +1,7 @@
 # acl
 
+<img src="../../assets/plugin-icons/acl.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Restrict a route to authenticated consumers in selected groups.
 
 ## Example

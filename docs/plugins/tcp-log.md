@@ -1,5 +1,7 @@
 # tcp-log
 
+<img src="../../assets/plugin-icons/tcp-log.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Logging](README.md#logging)
+
 Send serialized log entries to a TCP listener.
 
 ## Example

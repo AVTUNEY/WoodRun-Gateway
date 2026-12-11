@@ -1,5 +1,7 @@
 # grpc-gateway
 
+<img src="../../assets/plugin-icons/grpc-gateway.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Transformations](README.md#transformations)
+
 Transcode HTTP requests into gRPC calls using mappings from a protocol definition.
 
 ## Example

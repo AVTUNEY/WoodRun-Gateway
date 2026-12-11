@@ -1,5 +1,7 @@
 # loggly
 
+<img src="../../assets/plugin-icons/loggly.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Logging](README.md#logging)
+
 Send request logs to a Loggly syslog input.
 
 ## Example

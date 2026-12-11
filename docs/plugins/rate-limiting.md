@@ -1,5 +1,7 @@
 # rate-limiting
 
+<img src="../../assets/plugin-icons/rate-limiting.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 rate-limiting counts requests per period and rejects them with `429` once a limit is reached. Priority 910,
 protocols `http`, `https`, `grpc`, `grpcs`.
 

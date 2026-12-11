@@ -1,5 +1,7 @@
 # redirect
 
+<img src="../../assets/plugin-icons/redirect.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Return a redirect when a route matches.
 
 ## Example

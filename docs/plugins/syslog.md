@@ -1,5 +1,7 @@
 # syslog
 
+<img src="../../assets/plugin-icons/syslog.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Logging](README.md#logging)
+
 Write HTTP request logs to the node’s syslog service.
 
 ## Example

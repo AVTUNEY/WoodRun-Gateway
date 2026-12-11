@@ -1,5 +1,7 @@
 # ai-response-transformer
 
+<img src="../../assets/plugin-icons/ai-response-transformer.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [AI gateway](README.md#ai-gateway)
+
 Ask a model to transform a proxied response before returning it to the client.
 
 ## Example

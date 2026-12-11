@@ -1,5 +1,7 @@
 # session
 
+<img src="../../assets/plugin-icons/session.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Authentication](README.md#authentication)
+
 Reuse an authenticated consumer identity through a session cookie.
 
 ## Example

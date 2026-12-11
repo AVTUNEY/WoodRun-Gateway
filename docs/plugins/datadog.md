@@ -1,5 +1,7 @@
 # datadog
 
+<img src="../../assets/plugin-icons/datadog.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Observability](README.md#observability)
+
 Send gateway metrics to a DogStatsD receiver.
 
 ## Example

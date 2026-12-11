@@ -1,5 +1,7 @@
 # ai-request-transformer
 
+<img src="../../assets/plugin-icons/ai-request-transformer.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [AI gateway](README.md#ai-gateway)
+
 Ask a model to rewrite the request body before the upstream receives it.
 
 ## Example

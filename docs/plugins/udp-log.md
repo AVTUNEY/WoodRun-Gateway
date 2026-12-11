@@ -1,5 +1,7 @@
 # udp-log
 
+<img src="../../assets/plugin-icons/udp-log.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Logging](README.md#logging)
+
 Send serialized log entries as UDP datagrams.
 
 ## Example

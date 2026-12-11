@@ -1,5 +1,7 @@
 # bot-detection
 
+<img src="../../assets/plugin-icons/bot-detection.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Filter requests by matching the User-Agent header against bot patterns.
 
 ## Example

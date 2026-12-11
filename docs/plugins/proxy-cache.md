@@ -1,5 +1,7 @@
 # proxy-cache
 
+<img src="../../assets/plugin-icons/proxy-cache.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 Cache eligible upstream responses in node memory.
 
 ## Example

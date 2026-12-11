@@ -1,5 +1,7 @@
 # file-log
 
+<img src="../../assets/plugin-icons/file-log.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Logging](README.md#logging)
+
 Append serialized request records to a file on the gateway node.
 
 ## Example

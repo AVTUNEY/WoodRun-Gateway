@@ -1,5 +1,7 @@
 # cors
 
+<img src="../../assets/plugin-icons/cors.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Traffic control](README.md#traffic-control)
+
 cors answers browser preflight requests at the gateway and adds `Access-Control-*` headers to proxied responses.
 Priority 2000, protocols `http`, `https`, `grpc`, `grpcs`.
 

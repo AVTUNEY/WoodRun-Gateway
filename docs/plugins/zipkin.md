@@ -1,5 +1,7 @@
 # zipkin
 
+<img src="../../assets/plugin-icons/zipkin.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Observability](README.md#observability)
+
 Propagate trace context and report sampled spans to a Zipkin collector.
 
 ## Example

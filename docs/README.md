@@ -2,6 +2,8 @@
 
 WoodRun is a self-hosted .NET 10 API gateway. A route matches an incoming request to a service. Plugins can check credentials, limit traffic, and log the response.
 
+[Quickstart](getting-started.md) · [43 plugins by category](plugins/README.md) · [9 AI providers](ai-gateway.md#connect-a-provider)
+
 ## Send your first request
 
 [Install and run the gateway](getting-started.md) with a local upstream and an API key. Once both are running, send a request through the proxy.
@@ -22,7 +24,6 @@ A successful request returns `200 OK`. The echo service sees `/42` because the g
 
 ## Find a feature
 
-
 | Task | Guide |
 |---|---|
 | Choose ports, storage mode and CLI commands | [Node settings and CLI](operations/node-settings.md) |
@@ -32,7 +33,7 @@ A successful request returns `200 OK`. The echo service sees `/42` because the g
 | Serve HTTPS, select certificates, use upstream mTLS, or proxy gRPC and WebSocket | [TLS and HTTP protocols](proxy-protocols.md) |
 | Route TCP, terminate or pass through TLS, and relay UDP | [Stream routes](stream.md) |
 | Authenticate consumers, transform requests, cache responses, or invoke serverless functions | [Bundled plugin catalog](plugins/README.md) and [plugin scope](plugin-scopes.md) |
-| Route model requests, shape prompts and stream responses | [AI gateway](ai-gateway.md) |
+| Route model requests, shape prompts and stream responses | [AI provider setup](ai-gateway.md#connect-a-provider) and [prompt plugins](plugins/README.md#ai-gateway) |
 | Supply secrets, store configuration in Postgres or distribute it to data planes | [Secret references](operations/vaults.md), [Postgres](operations/postgres.md) and [hybrid mode](operations/hybrid-mode.md) |
 | Check readiness, collect metrics and follow a request | [Monitoring](operations/monitoring.md) |
 | Evaluate a workload | [Known limitations](limitations.md) and [benchmarks](benchmarks.md) |

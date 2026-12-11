@@ -1,5 +1,7 @@
 # ai-prompt-decorator
 
+<img src="../../assets/plugin-icons/ai-prompt-decorator.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [AI gateway](README.md#ai-gateway)
+
 Add messages before or after a client’s chat messages.
 
 ## Example

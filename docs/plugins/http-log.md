@@ -1,5 +1,7 @@
 # http-log
 
+<img src="../../assets/plugin-icons/http-log.png" width="24" height="24" alt=""> [Plugin catalog](README.md) › [Logging](README.md#logging)
+
 Send serialized gateway log entries to an HTTP collector.
 
 ## Example
