@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Atc/Fixtures/*.jsonl" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Transform/Fixtures/*.jsonl" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Snapshot/Fixtures/*.jsonl" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/WoodRun.Router/WoodRun.Router.csproj" />
+    <ProjectReference Include="../../src/WoodRun.Core/WoodRun.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+*.bin binary
+*.sse -text
+tests/**/Fixtures/** -text
+licenses/** -text

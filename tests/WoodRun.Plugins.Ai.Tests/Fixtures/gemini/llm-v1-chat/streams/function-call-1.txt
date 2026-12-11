@@ -1,0 +1,17 @@
+[{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "functionCall": {
+              "name": "add",
+              "args": {
+                "a": 2,
+                "b": 12
+              }
+            }
+          }
+        ]
+      },

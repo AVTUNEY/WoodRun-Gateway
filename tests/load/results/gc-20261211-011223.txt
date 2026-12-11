@@ -1,0 +1,274 @@
+Image sha256:34beede40ad32caa1c205912a49ab7014c0e6f3ed7d92bad419b412ff16aeea0
+Native image sha256:90e2d398ee3e8deba364c3d5e97089ae222e59a77fb4a8252e4fff9fbefbcabf
+
+server round 1
+load-gc server=True datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.01ms  529.63us  15.71ms   81.27%
+    Req/Sec    16.06k   724.53    17.96k    71.62%
+  Latency Distribution
+     50%    1.96ms
+     75%    2.20ms
+     90%    2.54ms
+     99%    3.95ms
+  1278849 requests in 20.01s, 340.27MB read
+Requests/sec:  63909.46
+Transfer/sec:     17.00MB
+p99.9 6011us
+
+datas round 1
+load-gc server=True datas=1 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.05ms  543.17us  11.48ms   81.48%
+    Req/Sec    15.71k     2.12k   71.41k    99.38%
+  Latency Distribution
+     50%    2.00ms
+     75%    2.23ms
+     90%    2.60ms
+     99%    4.01ms
+  1252732 requests in 20.10s, 333.32MB read
+Requests/sec:  62330.64
+Transfer/sec:     16.58MB
+p99.9 6076us
+
+workstation round 1
+load-gc server=False datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.07ms  639.22us  19.71ms   79.51%
+    Req/Sec    15.60k     1.71k   60.83k    98.50%
+  Latency Distribution
+     50%    1.97ms
+     75%    2.37ms
+     90%    2.80ms
+     99%    4.45ms
+  1243603 requests in 20.10s, 330.89MB read
+Requests/sec:  61877.79
+Transfer/sec:     16.46MB
+p99.9 6587us
+
+native-datas round 1
+Native AOT, published with server GC and DATAS
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.10ms  545.84us  17.29ms   83.06%
+    Req/Sec    15.35k   563.09    19.38k    74.75%
+  Latency Distribution
+     50%    2.04ms
+     75%    2.29ms
+     90%    2.63ms
+     99%    4.26ms
+  1222622 requests in 20.02s, 325.31MB read
+Requests/sec:  61084.45
+Transfer/sec:     16.25MB
+p99.9 6409us
+
+datas round 2
+load-gc server=True datas=1 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     1.94ms  544.79us  13.86ms   84.03%
+    Req/Sec    16.68k     2.12k   73.58k    98.88%
+  Latency Distribution
+     50%    1.88ms
+     75%    2.12ms
+     90%    2.45ms
+     99%    3.93ms
+  1329222 requests in 20.10s, 353.67MB read
+Requests/sec:  66136.78
+Transfer/sec:     17.60MB
+p99.9 6738us
+
+workstation round 2
+load-gc server=False datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.09ms  657.18us  18.88ms   80.06%
+    Req/Sec    15.50k   716.63    19.45k    78.75%
+  Latency Distribution
+     50%    1.97ms
+     75%    2.38ms
+     90%    2.83ms
+     99%    4.41ms
+  1234590 requests in 20.02s, 328.49MB read
+Requests/sec:  61674.24
+Transfer/sec:     16.41MB
+p99.9 7411us
+
+native-datas round 2
+Native AOT, published with server GC and DATAS
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.13ms    1.01ms  40.42ms   94.61%
+    Req/Sec    15.35k     2.03k   65.14k    98.75%
+  Latency Distribution
+     50%    2.04ms
+     75%    2.30ms
+     90%    2.64ms
+     99%    4.63ms
+  1224067 requests in 20.10s, 325.69MB read
+Requests/sec:  60899.22
+Transfer/sec:     16.20MB
+p99.9 18252us
+
+server round 2
+load-gc server=True datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.08ms  686.88us  22.43ms   86.63%
+    Req/Sec    15.61k     0.86k   18.62k    80.12%
+  Latency Distribution
+     50%    2.00ms
+     75%    2.27ms
+     90%    2.67ms
+     99%    4.47ms
+  1243137 requests in 20.02s, 330.77MB read
+Requests/sec:  62102.37
+Transfer/sec:     16.52MB
+p99.9 8583us
+
+workstation round 3
+load-gc server=False datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.15ms  689.53us  17.28ms   79.70%
+    Req/Sec    15.02k     1.74k   60.34k    97.88%
+  Latency Distribution
+     50%    2.03ms
+     75%    2.46ms
+     90%    2.94ms
+     99%    4.54ms
+  1197490 requests in 20.10s, 318.62MB read
+Requests/sec:  59578.45
+Transfer/sec:     15.85MB
+p99.9 7421us
+
+native-datas round 3
+Native AOT, published with server GC and DATAS
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.23ms  585.40us  12.18ms   81.44%
+    Req/Sec    14.48k     1.61k   54.58k    97.13%
+  Latency Distribution
+     50%    2.18ms
+     75%    2.42ms
+     90%    2.82ms
+     99%    4.53ms
+  1154200 requests in 20.10s, 307.10MB read
+Requests/sec:  57418.19
+Transfer/sec:     15.28MB
+p99.9 6237us
+
+server round 3
+load-gc server=True datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.06ms  557.14us  16.49ms   82.15%
+    Req/Sec    15.63k   836.84    18.42k    74.00%
+  Latency Distribution
+     50%    2.00ms
+     75%    2.25ms
+     90%    2.62ms
+     99%    4.22ms
+  1244503 requests in 20.02s, 331.13MB read
+Requests/sec:  62167.91
+Transfer/sec:     16.54MB
+p99.9 6643us
+
+datas round 3
+load-gc server=True datas=1 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.04ms  620.64us  23.65ms   84.36%
+    Req/Sec    15.89k     1.94k   66.56k    98.00%
+  Latency Distribution
+     50%    1.98ms
+     75%    2.21ms
+     90%    2.60ms
+     99%    4.41ms
+  1266977 requests in 20.10s, 337.11MB read
+Requests/sec:  63045.65
+Transfer/sec:     16.77MB
+p99.9 7757us
+
+native-datas round 4
+Native AOT, published with server GC and DATAS
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.22ms  585.76us  11.46ms   81.94%
+    Req/Sec    14.51k     1.60k   56.31k    96.88%
+  Latency Distribution
+     50%    2.17ms
+     75%    2.41ms
+     90%    2.81ms
+     99%    4.63ms
+  1156985 requests in 20.10s, 307.84MB read
+Requests/sec:  57561.86
+Transfer/sec:     15.32MB
+p99.9 6473us
+
+server round 4
+load-gc server=True datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.13ms  726.25us  24.25ms   88.25%
+    Req/Sec    15.26k     0.88k   17.50k    81.75%
+  Latency Distribution
+     50%    2.03ms
+     75%    2.29ms
+     90%    2.74ms
+     99%    4.53ms
+  1214968 requests in 20.01s, 323.27MB read
+Requests/sec:  60713.57
+Transfer/sec:     16.15MB
+p99.9 9766us
+
+datas round 4
+load-gc server=True datas=1 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.18ms  657.34us  18.70ms   83.67%
+    Req/Sec    14.80k     1.70k   58.43k    95.63%
+  Latency Distribution
+     50%    2.10ms
+     75%    2.34ms
+     90%    2.83ms
+     99%    4.80ms
+  1180065 requests in 20.10s, 313.99MB read
+Requests/sec:  58711.32
+Transfer/sec:     15.62MB
+p99.9 7981us
+
+workstation round 4
+load-gc server=False datas=0 processors=2
+Running 20s test @ http://gateway:8000/
+  4 threads and 128 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.36ms    1.28ms  39.86ms   94.65%
+    Req/Sec    14.02k     1.20k   28.39k    85.50%
+  Latency Distribution
+     50%    2.14ms
+     75%    2.65ms
+     90%    3.15ms
+     99%    5.90ms
+  1116870 requests in 20.04s, 297.17MB read
+Requests/sec:  55729.41
+Transfer/sec:     14.83MB
+p99.9 21654us

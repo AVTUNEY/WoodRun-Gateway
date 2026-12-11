@@ -1,0 +1,21 @@
+{
+  "extractor": "gcp",
+  "injector": "gcp",
+  "cases": [
+    {"description": "base case", "extract": true, "inject": true, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193;o=1"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": true, "trace_id": "0af7651916cd43dd8448eb211c80319c", "span_id": "b7ad6b7169203331", "trace_id_original_size": 16}},
+    {"description": "sampled = false", "extract": true, "inject": true, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193;o=0"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": false, "trace_id": "0af7651916cd43dd8448eb211c80319c", "span_id": "b7ad6b7169203331", "trace_id_original_size": 16}},
+    {"description": "no flag", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": false, "trace_id": "0af7651916cd43dd8448eb211c80319c", "span_id": "b7ad6b7169203331", "trace_id_original_size": 16}},
+    {"description": "default injection size is 16B", "extract": false, "inject": true, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193;o=1"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": true, "trace_id": "0af7651916cd43dd8448eb211c80319c", "span_id": "b7ad6b7169203331"}},
+    {"description": "invalid trace id (too short)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "123/13235353014750950193;o=0"}, "trace_id": "123", "err": "invalid GCP header; ignoring."},
+    {"description": "invalid trace id (too long)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "1234567890123456789012345678901234567890/13235353014750950193;o=0"}, "trace_id": "1234567890123456789012345678901234567890", "err": "invalid GCP header; ignoring."},
+    {"description": "invalid trace id (no hex)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "vvv/13235353014750950193;o=0"}, "trace_id": "8448eb211c80319c", "err": "invalid GCP header; ignoring."},
+    {"description": "missing span id", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/;o=0"}, "trace_id": "8448eb211c80319c", "err": "invalid GCP header; ignoring."},
+    {"description": "invalid span id (non digit)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/b7ad6b7169203331;o=0"}, "err": "invalid GCP header; ignoring."},
+    {"description": "invalid span id (too large)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/132353530147509501930;o=0"}, "err": "invalid GCP header; ignoring."},
+    {"description": "invalid sampling value (01)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193;o=01"}, "trace_id": "8448eb211c80319c", "err": "invalid GCP header; ignoring."},
+    {"description": "invalid sampling value (missing)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193;o="}, "trace_id": "8448eb211c80319c", "err": "invalid GCP header; ignoring."},
+    {"description": "invalid sampling value (non digit)", "extract": true, "inject": false, "headers": {"x-cloud-trace-context": "0af7651916cd43dd8448eb211c80319c/13235353014750950193;o=v"}, "trace_id": "8448eb211c80319c", "err": "invalid GCP header; ignoring."},
+    {"description": "missing trace id", "extract": false, "inject": true, "err": "gcp injector context is invalid: field trace_id not found in context", "ctx": {"span_id": "b7ad6b7169203331", "should_sample": false}},
+    {"description": "missing span id", "extract": false, "inject": true, "err": "gcp injector context is invalid: field span_id not found in context", "ctx": {"should_sample": false, "trace_id": "0af7651916cd43dd8448eb211c80319c"}}
+  ]
+}

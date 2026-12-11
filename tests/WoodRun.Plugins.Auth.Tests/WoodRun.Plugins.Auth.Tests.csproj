@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/WoodRun.Host/WoodRun.Host.csproj" />
+    <ProjectReference Include="../../src/WoodRun.Plugins.Auth/WoodRun.Plugins.Auth.csproj" />
+    <ProjectReference Include="../../src/WoodRun.Host/WoodRun.Host.csproj" />
+    <ProjectReference Include="../WoodRun.Plugins.Testing/WoodRun.Plugins.Testing.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Session/Fixtures/*.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

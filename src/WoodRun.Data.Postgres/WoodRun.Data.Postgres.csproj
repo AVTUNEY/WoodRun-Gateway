@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="WoodRun.Data.Postgres.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Migrations/Schema/*.sql" LogicalName="WoodRun.Data.Postgres.Schema.%(Filename).sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WoodRun.Core/WoodRun.Core.csproj" />
+    <ProjectReference Include="../WoodRun.Schema/WoodRun.Schema.csproj" />
+    <ProjectReference Include="../WoodRun.Declarative/WoodRun.Declarative.csproj" />
+  </ItemGroup>
+</Project>

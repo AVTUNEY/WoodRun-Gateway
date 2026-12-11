@@ -1,0 +1,15 @@
+bin/
+obj/
+BenchmarkDotNet.Artifacts/
+TestResults/
+*.user
+.vs/
+.idea/
+.DS_Store
+spikes/**/results/raw/
+spikes/**/publish/
+target/
+__pycache__/
+tests/load/publish/
+tests/load/publish-native/
+!tests/**/Fixtures/**/target/

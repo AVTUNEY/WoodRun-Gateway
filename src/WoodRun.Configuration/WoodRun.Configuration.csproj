@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../WoodRun.Core/WoodRun.Core.csproj" />
+    <ProjectReference Include="../WoodRun.Schema/WoodRun.Schema.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WoodRun.Configuration.Tests" />
+  </ItemGroup>
+</Project>

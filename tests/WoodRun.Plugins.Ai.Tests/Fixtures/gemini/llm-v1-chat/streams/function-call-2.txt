@@ -1,0 +1,54 @@
+      "finishReason": "STOP",
+      "safetyRatings": [
+        {
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.10498047,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.09423828
+        },
+        {
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.23535156,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.13378906
+        },
+        {
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.15917969,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.09814453
+        },
+        {
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.09033203,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.087402344
+        }
+      ]
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 47,
+    "candidatesTokenCount": 3,
+    "totalTokenCount": 50,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 47
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3
+      }
+    ]
+  },
+  "modelVersion": "gemini-1.5-pro-001",
+  "createTime": "2025-02-20T21:58:56.381597Z",
+  "responseId": "oKW3Z52lF4762PgP4P6i4Ak"
+}

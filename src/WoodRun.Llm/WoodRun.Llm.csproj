@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WoodRun.Core/WoodRun.Core.csproj" />
+    <ProjectReference Include="../WoodRun.Schema/WoodRun.Schema.csproj" />
+    <ProjectReference Include="../WoodRun.Pdk/WoodRun.Pdk.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WoodRun.Llm.Tests" />
+  </ItemGroup>
+</Project>

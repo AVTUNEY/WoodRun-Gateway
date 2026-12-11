@@ -1,0 +1,20 @@
+_format_version: "3.0"
+services:
+  - name: upstream
+    url: http://bench-upstream:80
+    routes:
+      - name: all
+        paths:
+          - /
+consumers:
+  - username: bench
+    keyauth_credentials:
+      - key: bench-key
+plugins:
+  - name: key-auth
+  - name: rate-limiting
+    config: {policy: local, second: 1000000}
+  - name: http-log
+    config:
+      http_endpoint: http://bench-upstream/__logs
+      queue: {max_batch_size: 100, max_coalescing_delay: 0.1}

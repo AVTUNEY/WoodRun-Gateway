@@ -1,0 +1,7 @@
+date=2026-12-09T21:46:37Z woodrun_image=woodrun gateway_cpus=2 gateway_cpuset=2-3 connections=128 duration=20s runs=3
+upstream-direct run1 rps=298785.02 p50=418.00us p90=506.00us p99=570.00us non2xx=0
+upstream-direct run2 rps=296214.68 p50=414.00us p90=601.00us p99=673.00us non2xx=0
+upstream-direct run3 rps=299251.33 p50=405.00us p90=606.00us p99=682.00us non2xx=0
+woodrun run1 rps=63386.19 p50=1.97ms p90=2.57ms p99=4.48ms non2xx=0
+woodrun run2 rps=64555.78 p50=1.93ms p90=2.51ms p99=4.10ms non2xx=0
+woodrun run3 rps=66248.06 p50=1.89ms p90=2.45ms p99=4.41ms non2xx=0

@@ -1,0 +1,15 @@
+{
+  "extractor": "instana",
+  "injector": "instana",
+  "cases": [
+    {"description": "base case", "extract": true, "inject": true, "headers": {"x-instana-s": "b7ad6b7169203331", "x-instana-l": "1", "x-instana-t": "0af7651916cd43dd8448eb211c80319c"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": true, "trace_id": "0af7651916cd43dd8448eb211c80319c", "span_id": "b7ad6b7169203331", "trace_id_original_size": 16}},
+    {"description": "sampled = false", "extract": true, "inject": true, "headers": {"x-instana-s": "b7ad6b7169203331", "x-instana-l": "0", "x-instana-t": "0af7651916cd43dd8448eb211c80319c"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": false, "trace_id": "0af7651916cd43dd8448eb211c80319c", "span_id": "b7ad6b7169203331", "trace_id_original_size": 16}},
+    {"description": "8B trace id", "extract": true, "inject": true, "headers": {"x-instana-s": "b7ad6b7169203331", "x-instana-l": "0", "x-instana-t": "8448eb211c80319c"}, "trace_id": "8448eb211c80319c", "ctx": {"should_sample": false, "trace_id": "00000000000000008448eb211c80319c", "span_id": "b7ad6b7169203331", "trace_id_original_size": 8}},
+    {"description": "big 16B trace ID", "extract": false, "inject": true, "headers": {"x-instana-s": "b7ad6b7169203331", "x-instana-t": "fffffffffffffffffffffffffffffff1"}, "trace_id": "fffffffffffffffffffffffffffffff1", "ctx": {"span_id": "b7ad6b7169203331", "trace_id": "fffffffffffffffffffffffffffffff1"}},
+    {"description": "invalid flag", "extract": false, "inject": false, "headers": {"x-instana-s": "b7ad6b7169203331", "x-instana-l": "5", "x-instana-t": "0af7651916cd43dd8448eb211c80319c"}, "trace_id": "0af7651916cd43dd8448eb211c80319c", "ctx": {"should_sample": true, "trace_id": "fffffffffffffffffffffffffffffff1", "span_id": "b7ad6b7169203331"}},
+    {"description": "invalid trace ID (non hex)", "extract": true, "inject": false, "headers": {"x-instana-s": "b7ad6b7169203331", "x-instana-t": "abcdefghijklmnop"}, "trace_id": "abcdefghijklmnop", "err": "x-instana-t header invalid; ignoring."},
+    {"description": "invalid trace ID (too long)", "extract": true, "inject": false, "headers": {"x-instana-t": "1234567890123456789012345678901234567890"}, "err": "x-instana-t header invalid; ignoring."},
+    {"description": "invalid trace ID (too short)", "extract": true, "inject": false, "headers": {"x-instana-t": "abc"}, "err": "x-instana-t header invalid; ignoring."},
+    {"description": "empty header", "extract": true, "inject": false, "headers": {"x-instana-t": ""}, "err": "x-instana-t header invalid; ignoring."}
+  ]
+}

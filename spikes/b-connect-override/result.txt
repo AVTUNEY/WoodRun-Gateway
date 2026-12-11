@@ -1,0 +1,36 @@
+Environment: macOS 27.2.1 Arm64, .NET 10.0.5
+| ID | Req | Scenario | Expected | Observed | Result |
+|---|---|---|---|---|---|
+| R1 | 1 | service host api.example.test (no DNS) → balancer picks 127.0.0.1:A | 200 port=56845 | 200 port=56845 | PASS |
+| R2 | 1 | pool-key URI, balancer alternates A,B,A,B | ports=56845,56846,56845,56846 reuse=True | ports=56845,56846,56845,56846 reuse=True | PASS |
+| R3* | 1 | negative control: URI = service host, balancer picks A then B | ports=56845,56845 (2nd request wrongly reuses A) | ports=56845,56845 (2nd request wrongly reuses A) | PASS |
+| H1 | 2 | preserve_host=false, service port 80; connect 127.0.0.1:A | Host=api.example.test port=56845 | Host=api.example.test port=56845 | PASS |
+| H2 | 2 | preserve_host=false, service port 8080; connect 127.0.0.1:A | Host=api.example.test:8080 port=56845 | Host=api.example.test:8080 port=56845 | PASS |
+| H3 | 2 | preserve_host=true, client Host client.example.test:9000; connect 127.0.0.1:A | Host=client.example.test:9000 port=56845 | Host=client.example.test:9000 port=56845 | PASS |
+| T1 | 3 | https, preserve_host=false | 200 SNI=api.example.test Host=api.example.test:56847 | 200 SNI=api.example.test Host=api.example.test:56847 | PASS |
+| T2 | 3 | https, preserve_host=true, client Host other.example.test:8443 | 200 SNI=other.example.test Host=other.example.test:8443 | 200 SNI=other.example.test Host=other.example.test:8443 | PASS |
+| T3 | 3 | https, service host is IP 127.0.0.1 | 200 SNI=none Host=127.0.0.1:56847 | 200 SNI=none Host=127.0.0.1:56847 | PASS |
+| T4 | 3 | https, service port 443 (connect to real port) | 200 SNI=api.example.test Host=api.example.test | 200 SNI=api.example.test Host=api.example.test | PASS |
+| T5 | 3 | handler-owned TLS: https://IP URI + Host header | 200 SNI=api.example.test Host=api.example.test:56847 | 200 SNI=api.example.test Host=api.example.test:56847 | PASS |
+| V1 | 3 | tls_verify=true, SNI api.example.test (in cert SAN) | 200 | 200 | PASS |
+| V2 | 3 | tls_verify=true, preserve_host SNI evil.example.test (not in SAN) | 502 AuthenticationException | 502 AuthenticationException | PASS |
+| V3 | 3 | tls_verify=false, preserve_host SNI evil.example.test | 200 | 200 | PASS |
+| T6* | 3 | negative control: grpcs with TLS in ConnectCallback (http:// URI → :scheme http) | 502 - SNI=- HttpProtocolException | 502 - SNI=- HttpProtocolException | PASS |
+| T7 | 3 | grpcs, handler-owned TLS, https://<pool-key-host> URI + Host header | 200 HTTP/2 SNI=api.example.test | 200 HTTP/2 SNI=api.example.test | PASS |
+| V4 | 3 | grpcs handler-owned TLS, tls_verify=true, SNI in SAN (PlaintextStreamFilter check) | 200 HTTP/2 SNI=api.example.test | 200 HTTP/2 SNI=api.example.test | PASS |
+| V5 | 3 | grpcs handler-owned TLS, tls_verify=true, preserve_host SNI evil.example.test | 502 - SNI=- AuthenticationException | 502 - SNI=- AuthenticationException | PASS |
+| V6 | 3 | https handler-owned TLS, tls_verify=true, preserve_host SNI evil.example.test | 502 - SNI=- AuthenticationException | 502 - SNI=- AuthenticationException | PASS |
+| V7 | 3 | https handler-owned TLS, tls_verify=false, preserve_host SNI evil.example.test | 200 HTTP/1.1 SNI=evil.example.test | 200 HTTP/1.1 SNI=evil.example.test | PASS |
+| P5 | 5 | grpcs handler-owned TLS: same SNI, tls_verify on/off/on/off | same=True split=True | same=True split=True | PASS |
+| O1 | 4 | connect_timeout=500, target 10.255.255.1:81 (SYN blackhole) | 500±100 ms, Connect | 505 ms, Connect (status 502, Request) | PASS |
+| O2 | 4 | read_timeout=500, upstream sleeps 1500 before headers (concurrent with O3) | 500±100 ms, Read | 507 ms, Read (status 504, RequestTimedOut) | PASS |
+| O3 | 4 | read_timeout=2000, upstream sleeps 1000, same handler, concurrent with O2 | 1000±100 ms, ok | 1003 ms, ok (status 200, None) | PASS |
+| O4 | 4 | read_timeout=500, upstream sends 1st chunk then stalls 2000 | 500±100 ms, Read | 503 ms, Read (status 502, ResponseBodyDestination) | PASS |
+| O5 | 4 | write_timeout=500, read_timeout=5000, upstream never reads 256 MB body | 500±100 ms, Write | 534 ms, Write (status 502, RequestBodyDestination) | PASS |
+| O6* | 4 | limitation: connect_timeout=1000 > read_timeout=300, blackhole | 300±100 ms, Read | 301 ms, Read (status 504, RequestTimedOut) | PASS |
+| P1 | 5 | pool-key URI: services api/other on same IP:port, A,B,A,B | SNI=api.example.test,other.example.test,api.example.test,other.example.test conns=x,y,x,y | SNI=api.example.test,other.example.test,api.example.test,other.example.test conns=x,y,x,y | PASS |
+| P2 | 5 | handler-owned TLS (https://IP + Host): A,B,A,B | SNI=api.example.test,other.example.test,api.example.test,other.example.test conns=x,y,x,y | SNI=api.example.test,other.example.test,api.example.test,other.example.test conns=x,y,x,y | PASS |
+| P3 | 5 | pool-key URI: same SNI, tls_verify on/off/on/off | SNI=api.example.test,api.example.test,api.example.test,api.example.test conns=x,y,x,y | SNI=api.example.test,api.example.test,api.example.test,api.example.test conns=x,y,x,y | PASS |
+| P4* | 5 | negative control: URI = target IP:port only, callback TLS, services api then other | SNI=api.example.test,api.example.test (2nd wrongly reuses api TLS session) | SNI=api.example.test,api.example.test (2nd wrongly reuses api TLS session) | PASS |
+
+31/31 passed

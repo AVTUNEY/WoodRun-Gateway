@@ -1,0 +1,7 @@
+{
+    "data": [
+        {
+            "generated_text": "[INST]\nWhat is Sans? ?\n[/INST]\n\n{\n    \"persons\": [\n      {\n        \"name\": \"Mira A\",\n        \"age\": 62\n      },\n      {\n        \"name\": \"Mira B\",\n        \"age\": 84\n      }\n    ]\n  }\n"
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WoodRun.Admin/WoodRun.Admin.csproj" />
+    <Project Path="src/WoodRun.Balancer/WoodRun.Balancer.csproj" />
+    <Project Path="src/WoodRun.Cli/WoodRun.Cli.csproj" />
+    <Project Path="src/WoodRun.Clustering/WoodRun.Clustering.csproj" />
+    <Project Path="src/WoodRun.Configuration/WoodRun.Configuration.csproj" />
+    <Project Path="src/WoodRun.Core/WoodRun.Core.csproj" />
+    <Project Path="src/WoodRun.Data.Postgres/WoodRun.Data.Postgres.csproj" />
+    <Project Path="src/WoodRun.Declarative/WoodRun.Declarative.csproj" />
+    <Project Path="src/WoodRun.Host/WoodRun.Host.csproj" />
+    <Project Path="src/WoodRun.Llm/WoodRun.Llm.csproj" />
+    <Project Path="src/WoodRun.Pdk/WoodRun.Pdk.csproj" />
+    <Project Path="src/WoodRun.Plugins.Ai/WoodRun.Plugins.Ai.csproj" />
+    <Project Path="src/WoodRun.Plugins.Auth/WoodRun.Plugins.Auth.csproj" />
+    <Project Path="src/WoodRun.Plugins.Logging/WoodRun.Plugins.Logging.csproj" />
+    <Project Path="src/WoodRun.Plugins.Observability/WoodRun.Plugins.Observability.csproj" />
+    <Project Path="src/WoodRun.Plugins.Serverless/WoodRun.Plugins.Serverless.csproj" />
+    <Project Path="src/WoodRun.Plugins.Traffic/WoodRun.Plugins.Traffic.csproj" />
+    <Project Path="src/WoodRun.Plugins.Transform/WoodRun.Plugins.Transform.csproj" />
+    <Project Path="src/WoodRun.Proxy/WoodRun.Proxy.csproj" />
+    <Project Path="src/WoodRun.Router/WoodRun.Router.csproj" />
+    <Project Path="src/WoodRun.Schema/WoodRun.Schema.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WoodRun.Admin.Tests/WoodRun.Admin.Tests.csproj" />
+    <Project Path="tests/WoodRun.Architecture.Tests/WoodRun.Architecture.Tests.csproj" />
+    <Project Path="tests/WoodRun.Balancer.Tests/WoodRun.Balancer.Tests.csproj" />
+    <Project Path="tests/WoodRun.Benchmarks/WoodRun.Benchmarks.csproj" />
+    <Project Path="tests/WoodRun.Clustering.Tests/WoodRun.Clustering.Tests.csproj" />
+    <Project Path="tests/WoodRun.Configuration.Tests/WoodRun.Configuration.Tests.csproj" />
+    <Project Path="tests/WoodRun.Core.Tests/WoodRun.Core.Tests.csproj" />
+    <Project Path="tests/WoodRun.Data.Postgres.Tests/WoodRun.Data.Postgres.Tests.csproj" />
+    <Project Path="tests/WoodRun.Declarative.Tests/WoodRun.Declarative.Tests.csproj" />
+    <Project Path="tests/WoodRun.EchoUpstream/WoodRun.EchoUpstream.csproj" />
+    <Project Path="tests/WoodRun.Host.Tests/WoodRun.Host.Tests.csproj" />
+    <Project Path="tests/WoodRun.Llm.Tests/WoodRun.Llm.Tests.csproj" />
+    <Project Path="tests/WoodRun.Pdk.Tests/WoodRun.Pdk.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Ai.Tests/WoodRun.Plugins.Ai.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Auth.Tests/WoodRun.Plugins.Auth.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Logging.Tests/WoodRun.Plugins.Logging.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Observability.Tests/WoodRun.Plugins.Observability.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Serverless.Tests/WoodRun.Plugins.Serverless.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Testing/WoodRun.Plugins.Testing.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Traffic.Tests/WoodRun.Plugins.Traffic.Tests.csproj" />
+    <Project Path="tests/WoodRun.Plugins.Transform.Tests/WoodRun.Plugins.Transform.Tests.csproj" />
+    <Project Path="tests/WoodRun.Proxy.Tests/WoodRun.Proxy.Tests.csproj" />
+    <Project Path="tests/WoodRun.Router.Tests/WoodRun.Router.Tests.csproj" />
+    <Project Path="tests/WoodRun.Schema.Tests/WoodRun.Schema.Tests.csproj" />
+  </Folder>
+</Solution>

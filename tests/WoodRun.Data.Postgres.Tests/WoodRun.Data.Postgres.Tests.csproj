@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+    <PackageReference Include="Testcontainers" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/WoodRun.Data.Postgres/WoodRun.Data.Postgres.csproj" />
+    <ProjectReference Include="../../src/WoodRun.Cli/WoodRun.Cli.csproj" />
+    <ProjectReference Include="../../src/WoodRun.Host/WoodRun.Host.csproj" />
+  </ItemGroup>
+</Project>

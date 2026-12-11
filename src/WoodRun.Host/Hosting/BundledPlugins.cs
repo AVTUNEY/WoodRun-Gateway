@@ -1,0 +1,96 @@
+using WoodRun.Pdk.Plugins;
+using WoodRun.Plugins.Ai.AiPromptDecorator;
+using WoodRun.Plugins.Ai.AiPromptGuard;
+using WoodRun.Plugins.Ai.AiPromptTemplate;
+using WoodRun.Plugins.Ai.AiProxy;
+using WoodRun.Plugins.Ai.AiRequestTransformer;
+using WoodRun.Plugins.Ai.AiResponseTransformer;
+using WoodRun.Plugins.Auth.Acl;
+using WoodRun.Plugins.Auth.BasicAuth;
+using WoodRun.Plugins.Auth.HmacAuth;
+using WoodRun.Plugins.Auth.Jwt;
+using WoodRun.Plugins.Auth.KeyAuth;
+using WoodRun.Plugins.Auth.LdapAuth;
+using WoodRun.Plugins.Auth.OAuth2;
+using WoodRun.Plugins.Auth.Session;
+using WoodRun.Plugins.Logging.FileLog;
+using WoodRun.Plugins.Logging.HttpLog;
+using WoodRun.Plugins.Logging.Loggly;
+using WoodRun.Plugins.Logging.Syslog;
+using WoodRun.Plugins.Logging.TcpLog;
+using WoodRun.Plugins.Logging.UdpLog;
+using WoodRun.Plugins.Observability.Datadog;
+using WoodRun.Plugins.Observability.OpenTelemetry;
+using WoodRun.Plugins.Observability.Prometheus;
+using WoodRun.Plugins.Observability.Statsd;
+using WoodRun.Plugins.Observability.Zipkin;
+using WoodRun.Plugins.Serverless.AwsLambda;
+using WoodRun.Plugins.Serverless.AzureFunctions;
+using WoodRun.Plugins.Traffic.Acme;
+using WoodRun.Plugins.Traffic.BotDetection;
+using WoodRun.Plugins.Traffic.Cors;
+using WoodRun.Plugins.Traffic.IpRestriction;
+using WoodRun.Plugins.Traffic.ProxyCache;
+using WoodRun.Plugins.Traffic.RateLimiting;
+using WoodRun.Plugins.Traffic.Redirect;
+using WoodRun.Plugins.Traffic.RequestSizeLimiting;
+using WoodRun.Plugins.Traffic.RequestTermination;
+using WoodRun.Plugins.Traffic.ResponseRatelimiting;
+using WoodRun.Plugins.Transform.CorrelationId;
+using WoodRun.Plugins.Transform.GrpcGateway;
+using WoodRun.Plugins.Transform.GrpcWeb;
+using WoodRun.Plugins.Transform.RequestTransformer;
+using WoodRun.Plugins.Transform.ResponseTransformer;
+using WoodRun.Plugins.Transform.StandardWebhooks;
+
+namespace WoodRun.Host.Hosting;
+
+public static class BundledPlugins
+{
+    public static IReadOnlyList<IPluginDefinition> Create(PluginServices services) =>
+    [
+        new CorrelationIdDefinition(),
+        new CorsDefinition(),
+        new JwtDefinition(),
+        new OAuth2Definition(),
+        new KeyAuthDefinition(),
+        new LdapAuthDefinition(),
+        new BasicAuthDefinition(),
+        new HmacAuthDefinition(),
+        new IpRestrictionDefinition(),
+        new RequestSizeLimitingDefinition(),
+        new AclDefinition(),
+        new RateLimitingDefinition(),
+        new ResponseRatelimitingDefinition(),
+        new RedirectDefinition(),
+        new RequestTransformerDefinition(),
+        new ResponseTransformerDefinition(),
+        new StandardWebhooksDefinition(),
+        new ProxyCacheDefinition(),
+        new AwsLambdaDefinition(services),
+        new AzureFunctionsDefinition(),
+        new SessionDefinition(services),
+        new PrometheusDefinition(services),
+        new OpenTelemetryDefinition(),
+        new ZipkinDefinition(),
+        new HttpLogDefinition(),
+        new StatsdDefinition(),
+        new DatadogDefinition(),
+        new FileLogDefinition(),
+        new TcpLogDefinition(),
+        new UdpLogDefinition(),
+        new SyslogDefinition(),
+        new LogglyDefinition(),
+        new BotDetectionDefinition(),
+        new RequestTerminationDefinition(),
+        new AcmeDefinition(services),
+        new GrpcGatewayDefinition(),
+        new GrpcWebDefinition(),
+        new AiRequestTransformerDefinition(services),
+        new AiPromptTemplateDefinition(services),
+        new AiPromptDecoratorDefinition(services),
+        new AiPromptGuardDefinition(services),
+        new AiProxyDefinition(services),
+        new AiResponseTransformerDefinition(services),
+    ];
+}

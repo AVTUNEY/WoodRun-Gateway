@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="WoodRun.Plugins.Observability" />
+    <EmbeddedResource Include="Protobuf/Include/**/*.proto" LogicalName="woodrun-proto/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

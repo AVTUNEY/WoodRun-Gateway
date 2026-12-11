@@ -1,0 +1,8 @@
+date=2026-12-10T18:12:01Z scenario=key-auth-rate-log woodrun_image=woodrun:phase8 gc_server=1 datas=1 gateway_cpus=2 gateway_cpuset=2-3 connections=128 duration=20s runs=3
+upstream-direct run1 rps=306369.50 p50=410.00us p90=515.00us p99=589.00us p99.9=670us non2xx=0 socket_errors=0
+upstream-direct run2 rps=306999.27 p50=402.00us p90=490.00us p99=552.00us p99.9=607us non2xx=0 socket_errors=0
+upstream-direct run3 rps=300964.60 p50=414.00us p90=515.00us p99=600.00us p99.9=2619us non2xx=0 socket_errors=0
+woodrun run1 rps=25802.72 p50=4.40ms p90=7.54ms p99=11.07ms p99.9=15483us non2xx=0 socket_errors=0
+woodrun run2 rps=26613.88 p50=4.21ms p90=7.34ms p99=10.43ms p99.9=14266us non2xx=0 socket_errors=0
+woodrun run3 rps=26108.71 p50=4.30ms p90=7.54ms p99=10.37ms p99.9=14857us non2xx=0 socket_errors=0
+woodrun log_batches=16957

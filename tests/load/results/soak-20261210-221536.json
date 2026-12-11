@@ -1,0 +1,26 @@
+{
+  "duration_seconds": 3600.003,
+  "clients": 8,
+  "image": "woodrun:phase8",
+  "reloads": 720,
+  "recoveries": 60,
+  "responses": {
+    "ok": 37186135,
+    "fault_5xx": 14759
+  },
+  "resources": {
+    "rss_kib": {
+      "early_median": 136628.0,
+      "late_median": 138164.0,
+      "growth_limit": 6831.400000000001,
+      "peak": 138544
+    },
+    "open_fds": {
+      "early_median": 258.0,
+      "late_median": 258.0,
+      "growth_limit": 5.16,
+      "peak": 259
+    }
+  },
+  "passed": true
+}

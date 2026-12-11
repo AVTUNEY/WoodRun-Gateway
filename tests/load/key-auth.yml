@@ -1,0 +1,14 @@
+_format_version: "3.0"
+services:
+  - name: upstream
+    url: http://bench-upstream:80
+    routes:
+      - name: all
+        paths:
+          - /
+consumers:
+  - username: bench
+    keyauth_credentials:
+      - key: bench-key
+plugins:
+  - name: key-auth

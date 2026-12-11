@@ -1,0 +1,7 @@
+date=2026-12-10T18:04:51Z scenario=bare woodrun_image=woodrun:phase8 gc_server=1 datas=1 gateway_cpus=2 gateway_cpuset=2-3 connections=128 duration=20s runs=3
+upstream-direct run1 rps=286921.01 p50=429.00us p90=525.00us p99=825.00us p99.9=3422us non2xx=0 socket_errors=0
+upstream-direct run2 rps=281412.62 p50=434.00us p90=544.00us p99=1.03ms p99.9=6324us non2xx=0 socket_errors=0
+upstream-direct run3 rps=250120.86 p50=449.00us p90=771.00us p99=6.91ms p99.9=32010us non2xx=0 socket_errors=0
+woodrun run1 rps=53667.15 p50=2.21ms p90=3.27ms p99=10.12ms p99.9=28414us non2xx=0 socket_errors=0
+woodrun run2 rps=57091.41 p50=2.15ms p90=2.91ms p99=5.36ms p99.9=13159us non2xx=0 socket_errors=0
+woodrun run3 rps=56906.64 p50=2.16ms p90=2.91ms p99=5.50ms p99.9=26602us non2xx=0 socket_errors=0

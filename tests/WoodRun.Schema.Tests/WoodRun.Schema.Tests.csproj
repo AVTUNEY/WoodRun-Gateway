@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Using Include="System.Text.Json.Nodes" />
+    <Using Include="System.Text.RegularExpressions" />
+    <Using Include="WoodRun.Schema" />
+    <Using Include="WoodRun.Schema.Definitions" />
+    <Using Include="WoodRun.Schema.EntityChecks" />
+    <Using Include="WoodRun.Schema.Errors" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/WoodRun.Schema/WoodRun.Schema.csproj" />
+    <ProjectReference Include="../../src/WoodRun.Router/WoodRun.Router.csproj" />
+  </ItemGroup>
+</Project>

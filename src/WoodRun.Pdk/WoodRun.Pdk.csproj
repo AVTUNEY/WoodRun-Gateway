@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WoodRun.Core/WoodRun.Core.csproj" />
+    <ProjectReference Include="../WoodRun.Schema/WoodRun.Schema.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WoodRun.Plugins.Transform" />
+    <InternalsVisibleTo Include="WoodRun.Plugins.Transform.Tests" />
+    <InternalsVisibleTo Include="WoodRun.Plugins.Observability" />
+    <InternalsVisibleTo Include="WoodRun.Proxy" />
+    <InternalsVisibleTo Include="WoodRun.Pdk.Tests" />
+  </ItemGroup>
+</Project>

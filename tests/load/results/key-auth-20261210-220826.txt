@@ -1,0 +1,7 @@
+date=2026-12-10T18:08:26Z scenario=key-auth woodrun_image=woodrun:phase8 gc_server=1 datas=1 gateway_cpus=2 gateway_cpuset=2-3 connections=128 duration=20s runs=3
+upstream-direct run1 rps=290246.28 p50=424.00us p90=521.00us p99=779.00us p99.9=4814us non2xx=0 socket_errors=0
+upstream-direct run2 rps=278993.35 p50=429.00us p90=580.00us p99=1.47ms p99.9=8233us non2xx=0 socket_errors=0
+upstream-direct run3 rps=282059.20 p50=419.00us p90=643.00us p99=8.34ms p99.9=181754us non2xx=0 socket_errors=0
+woodrun run1 rps=53252.37 p50=2.32ms p90=2.98ms p99=5.02ms p99.9=8977us non2xx=0 socket_errors=0
+woodrun run2 rps=54130.70 p50=2.31ms p90=2.89ms p99=4.27ms p99.9=6119us non2xx=0 socket_errors=0
+woodrun run3 rps=53793.42 p50=2.32ms p90=2.90ms p99=3.91ms p99.9=5888us non2xx=0 socket_errors=0

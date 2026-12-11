@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Yarp.ReverseProxy" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WoodRun.Proxy.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WoodRun.Core/WoodRun.Core.csproj" />
+    <ProjectReference Include="../WoodRun.Pdk/WoodRun.Pdk.csproj" />
+    <ProjectReference Include="../WoodRun.Router/WoodRun.Router.csproj" />
+    <ProjectReference Include="../WoodRun.Balancer/WoodRun.Balancer.csproj" />
+  </ItemGroup>
+</Project>

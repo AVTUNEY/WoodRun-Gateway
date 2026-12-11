@@ -1,0 +1,9 @@
+WoodRun
+Copyright 2026 The WoodRun Authors
+
+This product bundles Protocol Buffers definitions (src/WoodRun.Core/Protobuf/Include/google/protobuf),
+Copyright 2008 Google Inc., licensed under the BSD 3-Clause License, and Google API definitions
+(src/WoodRun.Core/Protobuf/Include/google/api), Copyright 2015 Google Inc. and Copyright 2018 Google LLC,
+licensed under the Apache License, Version 2.0. Their license headers are kept in the files.
+
+The licenses directory contains the dependency licenses and third-party notices distributed with the WoodRun host.

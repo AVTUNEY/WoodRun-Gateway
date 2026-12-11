@@ -1,0 +1,7 @@
+date=2026-12-09T12:37:32Z woodrun_image=woodrun-spike-bareproxy gateway_cpus=2 gateway_cpuset=2-3 connections=128 duration=20s runs=3
+upstream-direct run1 rps=313820.22 p50=383.00us p90=492.00us p99=646.00us non2xx=0
+upstream-direct run2 rps=307843.80 p50=395.00us p90=492.00us p99=599.00us non2xx=0
+upstream-direct run3 rps=299558.76 p50=420.00us p90=571.00us p99=677.00us non2xx=0
+woodrun run1 rps=62819.40 p50=1.85ms p90=2.95ms p99=8.92ms non2xx=0
+woodrun run2 rps=65464.33 p50=1.87ms p90=2.50ms p99=4.61ms non2xx=0
+woodrun run3 rps=67814.36 p50=1.81ms p90=2.37ms p99=4.00ms non2xx=0
